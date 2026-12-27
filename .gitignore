@@ -1,0 +1,25 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Raw datasets
+data/raw/
+data/processed/
+*.parquet
+*.csv
+
+# Include aggregated analytical outputs
+!data/exports/*.csv
+
+# System files
+.DS_Store
+
+# IDE
+.vscode/

@@ -1,0 +1,6 @@
+customer_segment,total_users,user_percentage,segment_revenue,revenue_per_user,avg_sessions
+Single-session Browser,1388888,45.95,0.00,0.00,1.00
+Returning Browser,1151944,38.11,0.00,0.00,4.00
+Single-session Buyer,235461,7.79,70147843.62,297.92,5.34
+Cart Abandoner,134340,4.44,0.00,0.00,5.79
+Repeat Buyer,111657,3.69,159809658.65,1431.26,10.89
